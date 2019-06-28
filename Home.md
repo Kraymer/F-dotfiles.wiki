@@ -1,4 +1,4 @@
 ## Documentation
 
 Files tree are generated using the command
-`tree -I .gitignore -L3`
+`tree -a -I .gitignore -I README.md -L 4`
